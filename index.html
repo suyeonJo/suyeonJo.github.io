@@ -118,17 +118,6 @@
             </ul>
           </div>
         </article>
-        <article class="skill">
-          <h3>데이터 파이프라인</h3>
-          <p class="say">실제로 저장된 것만 내보내고, 두 저장소를 매일 대조합니다.</p>
-          <p class="tools">Kafka와 PyFlink 실시간 처리, PostgreSQL과 Elasticsearch 정합성</p>
-          <div class="proof">
-            <b>근거 프로젝트</b>
-            <ul>
-              <li><a href="#reday">ReDay</a></li>
-            </ul>
-          </div>
-        </article>
       </div>
     </div>
   </section>
@@ -145,7 +134,8 @@
         <ul>
         <li>
           <a class="prow" href="#amore-fit">
-            <div>
+            <div class="pmain">
+              <img class="thumb" src="assets/img/thumb-amore-fit.webp" width="320" height="200" loading="lazy" decoding="async" alt="">
               <h3>Amore-Fit <small>인플루언서 큐레이션 AI 에이전트 서비스</small></h3>
               <p class="one">마케터가 손으로 하던 인플루언서 탐색, 검증, 추천, 제안서 작성을 AI 에이전트 작업 공간 하나로 묶었습니다.</p>
             </div>
@@ -158,7 +148,8 @@
         </li>
         <li>
           <a class="prow" href="#my-town-report">
-            <div>
+            <div class="pmain">
+              <img class="thumb" src="assets/img/thumb-my-town-report.webp" width="320" height="200" loading="lazy" decoding="async" alt="">
               <h3>우리동네 리포트 <small>사진 한 장 생활 민원 에이전트</small></h3>
               <p class="one">사진 한 장으로 위치, 문제 유형, 담당 부서를 찾아 신고문을 만들고 신고 메일 발송까지 합니다.</p>
             </div>
@@ -171,7 +162,8 @@
         </li>
         <li>
           <a class="prow" href="#ai-top-100">
-            <div>
+            <div class="pmain">
+              <img class="thumb" src="assets/img/thumb-ai-top-100.webp" width="320" height="200" loading="lazy" decoding="async" alt="">
               <h3>AI TOP 100 예선 <small>카카오톡 상담 에이전트</small></h3>
               <p class="one">가상의 산지직송 조합 카카오톡 상담 에이전트를 운영 서버에 올리고 자동 심사를 받았습니다.</p>
             </div>
@@ -183,21 +175,9 @@
           </a>
         </li>
         <li>
-          <a class="prow" href="#reday">
-            <div>
-              <h3>ReDay <small>수면·활동 리듬 데이터 파이프라인</small></h3>
-              <p class="one">걸음·수면 기록을 15분 단위 하루 리듬으로 바꾸는 데이터 파이프라인과 웰니스 서비스입니다.</p>
-            </div>
-            <div class="cell"><span class="lbl">내 몫</span>Kafka와 PyFlink 실시간 스트림 처리, PostgreSQL과 Elasticsearch 정합성을 맡았습니다.</div>
-            <div class="cell"><span class="lbl">결과</span><span class="pill pill-state">진행 중</span> 처리량을 초당 1,577건에서 6,098건으로 높였습니다.
-              <div class="meta"><span>2026.11 ~ 12</span><span>2인 팀</span><span class="wide">SSAFY 데이터 트랙 최종 프로젝트</span></div>
-            </div>
-            <svg class="go" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </li>
-        <li>
           <a class="prow" href="#vqa">
-            <div>
+            <div class="pmain">
+              <img class="thumb" src="assets/img/thumb-vqa.webp" width="320" height="200" loading="lazy" decoding="async" alt="">
               <h3>SSAFY AI 챌린지 <small>한국어 간판·메뉴 VQA</small></h3>
               <p class="one">간판·메뉴 이미지 속 한국어 글자를 읽고 4지선다 답을 고르는 VLM 문제를 풀었습니다.</p>
             </div>
@@ -210,7 +190,8 @@
         </li>
         <li>
           <a class="prow" href="#paladoc">
-            <div>
+            <div class="pmain">
+              <img class="thumb" src="assets/img/thumb-paladoc.webp" width="320" height="200" loading="lazy" decoding="async" alt="">
               <h3>PALADOC <small>정부 R&amp;D 사업계획서 작성 지원 에이전트</small></h3>
               <p class="one">정부 R&amp;D 공고문을 읽고 대화로 정보를 받아 사업계획서 항목을 써 주는 에이전트입니다.</p>
             </div>
@@ -223,7 +204,8 @@
         </li>
         <li>
           <a class="prow" href="#festival">
-            <div>
+            <div class="pmain">
+              <img class="thumb" src="assets/img/thumb-festival.webp" width="320" height="200" loading="lazy" decoding="async" alt="">
               <h3>전남 축제 데이터 대시보드 <small>Festival Insights</small></h3>
               <p class="one">축제별 방문객, 매출, 예산, 홍보량을 지도와 차트로 비교하고 조건별 예측 보고서를 받는 서비스입니다.</p>
             </div>
@@ -241,15 +223,16 @@
 
   <div class="pzone">
   <nav class="pnav" aria-label="프로젝트 빠른 이동">
-    <ul class="glass g1 shine">
+    <div class="pnav-in glass g1 shine">
+    <ul>
       <li><a href="#amore-fit" data-spy="amore-fit">Amore-Fit</a></li>
       <li><a href="#my-town-report" data-spy="my-town-report">우리동네 리포트</a></li>
       <li><a href="#ai-top-100" data-spy="ai-top-100">AI TOP 100</a></li>
-      <li><a href="#reday" data-spy="reday">ReDay</a></li>
       <li><a href="#vqa" data-spy="vqa">AI 챌린지</a></li>
       <li><a href="#paladoc" data-spy="paladoc">PALADOC</a></li>
       <li><a href="#festival" data-spy="festival">전남 축제</a></li>
     </ul>
+    </div>
   </nav>
 
   <section class="proj-sec has-deco" id="amore-fit" aria-labelledby="amore-fit-h">
@@ -264,6 +247,17 @@
       </header>
       <div class="sheet">
       <dl class="metas"><div><dt>기간</dt><dd>2025.11 ~ 2026.02</dd></div><div><dt>인원</dt><dd>2인 팀</dd></div><div><dt>대회</dt><dd>아모레퍼시픽<br>AI Innovation Challenge 2026</dd></div><div><dt>내 역할</dt><dd>기획, 에이전트 흐름 설계,<br>통합, 배포</dd></div></dl>
+      <div class="shots shots-duo">
+        <div class="shots-note"><h3>화면</h3><p>2인 팀 프로젝트의 시연 화면입니다. 인플루언서 이름은 가렸습니다. 화면 속 신뢰도와 예상 참여율은 팀원이 만든 ML 모델의 결과이고, 저는 그 값을 화면과 제안서에 연결했습니다.</p></div>
+        <figure class="shot shot-main">
+          <a class="frame frame-web zoom" href="assets/img/amore-fit-01.webp"><img src="assets/img/amore-fit-01.webp" width="1600" height="1004" loading="lazy" decoding="async" alt="Amore-Fit 작업 공간 화면. 왼쪽 칸에 올린 자료와 적용된 채널, 가운데 칸에 추천 근거 대화와 인플루언서 레이더 차트, 오른쪽 칸에 최종 매칭 제안서 같은 문서를 만드는 버튼이 있습니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>세 칸 작업 공간. 왼쪽에서 자료를 올리고, 가운데에서 대화로 살펴보고, 오른쪽에서 문서를 만듭니다.</figcaption>
+        </figure>
+        <figure class="shot shot-sub">
+          <a class="frame frame-web zoom" href="assets/img/amore-fit-02.webp"><img src="assets/img/amore-fit-02.webp" width="1400" height="875" loading="lazy" decoding="async" alt="최종 매칭 제안서 창. 캠페인 개요 아래에 추천 인플루언서 목록이 매칭도, 팔로워 수, 예상 참여율과 함께 나옵니다. 이름은 가렸습니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>오른쪽 칸에서 만든 최종 매칭 제안서</figcaption>
+        </figure>
+      </div>
       <div class="two">
         <div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>서비스를 기획하고 에이전트 흐름을 설계했습니다.</li><li>화면, 서버, API, DB, RAG를 통합하고 GCP Cloud Run과 GitHub Actions로 배포했습니다.</li><li>인플루언서와 판매 채널 소개글 임베딩을 pgvector에 저장하고 채널 적합도 점수를 계산했습니다.</li><li>팀원이 만든 ML 모델의 결과(신뢰도, 예측 참여율, 최종 점수)를 DB에 저장해 필터, 차트, 제안서가 같은 점수를 쓰게 연결했습니다.</li></ul><p class="aside">ML 모델 3종(허수 계정 판별, 신뢰도, 성과 예측)은 팀원이 맡았습니다.</p></div></div>
         <div><div class="blk"><h3>결과</h3><p>아모레퍼시픽 AI Innovation Challenge 2026에서 우수상(AI 에이전트 제작 부문 2위)을 받았습니다.</p><p>오른쪽 칸에서는 최종 매칭 제안서, AI 시나리오 브리프, 예측 성과 시트, 리스크 가이드 4종을 만듭니다.</p></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">PostgreSQL(Supabase)</span><span class="tag">pgvector</span><span class="tag">ChromaDB</span><span class="tag">GCP Cloud Run</span><span class="tag">GitHub Actions</span><span class="tag">Apify</span><span class="tag">Vision API</span></dd></div></dl></div></div>
@@ -339,6 +333,21 @@
       </header>
       <div class="sheet">
       <dl class="metas"><div><dt>기간</dt><dd>2025.10.29 ~ 31<br>2박 3일 오프라인</dd></div><div><dt>형태</dt><dd>팀 프로젝트</dd></div><div><dt>대회</dt><dd>AI 프론티어 해커톤<br>광주인공지능사관학교</dd></div><div><dt>내 역할</dt><dd>팀장, AI 흐름, 발표</dd></div></dl>
+      <div class="shots shots-phones">
+        <div class="shots-note"><h3>화면</h3><p>팀 프로젝트의 휴대폰 시연 화면입니다. 앱 화면과 서버는 팀원이 만들었고, 셋째 화면의 'AI 분석' 글이 제가 만든 사진 분석 단계의 결과입니다. 화면의 '접수 완료'는 앱 안의 표시이고, 시연에서는 신고 메일을 팀 메일함으로 보내 발송을 확인했습니다. 주소는 가렸습니다.</p></div>
+        <figure class="shot">
+          <a class="frame frame-phone zoom" href="assets/img/my-town-report-01.webp"><img src="assets/img/my-town-report-01.webp" width="629" height="1200" loading="lazy" decoding="async" alt="우리동네 리포트 앱의 시작 화면. 카메라 권한과 위치 정보 안내, '권한 허용하고 시작하기' 버튼이 있습니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>시작</figcaption>
+        </figure>
+        <figure class="shot">
+          <a class="frame frame-phone zoom" href="assets/img/my-town-report-02.webp"><img src="assets/img/my-town-report-02.webp" width="629" height="1200" loading="lazy" decoding="async" alt="신고 화면. 밤에 찍은 가로등 사진 아래에 상황 설명 칸과 '신고 제출하기' 버튼이 있습니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>사진 올리기</figcaption>
+        </figure>
+        <figure class="shot">
+          <a class="frame frame-phone zoom" href="assets/img/my-town-report-03.webp"><img src="assets/img/my-town-report-03.webp" width="629" height="1200" loading="lazy" decoding="async" alt="신고 내역 화면. 사진 아래에 '접수 완료' 표시, 날짜, 가린 주소가 있고, 'AI 분석: 가로등이 고장나 야간 보행 안전에 문제가 있습니다. 빠른 수리가 필요합니다'라는 글이 보입니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>신고 내역과 AI 분석</figcaption>
+        </figure>
+      </div>
       <div class="two">
         <div><div class="blk"><h3>과제</h3><p>대회 주제는 생성형 AI를 활용한 사회문제 해결이었습니다. 시민이 사진을 찍으면 위치, 문제 유형, 담당 부서, 신고문까지 처리하는 서비스를 만들었습니다.</p></div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>사진에서 메일 발송까지 이어지는 LangGraph 7개 노드 AI 흐름을 노트북(ipynb)에서 만들었습니다.</li><li>그 흐름 안에서 GPT-4o Vision 사진 분석과, 검사에서 떨어진 신고문을 실패 사유와 함께 다시 쓰게 하는 재작성 루프를 구현했습니다.</li><li>팀장을 맡았고, 발표를 했습니다. 발표 자료는 팀원과 함께 만들었습니다.</li></ul><p class="aside">앱 화면과 서버는 팀원이 맡았습니다.</p></div></div>
         <div><div class="blk"><h3>결과</h3><p>AI 프론티어 해커톤에서 대상을 받았습니다. 시연에서는 담당 부서 대신 팀 메일을 두고, 휴대폰으로 찍은 사진이 신고 메일로 발송되는 것까지 보여 주었습니다.</p><p class="aside">확인한 범위는 팀 메일함에 신고 메일이 도착하는 데까지입니다. 실제 행정기관에 보내는 것은 하지 않았습니다.</p></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">LangGraph</span><span class="tag">GPT-4o Vision</span><span class="tag">카카오 지도 API</span><span class="tag">SMTP</span><span class="tag">FastAPI</span><span class="tag">React</span></dd></div></dl></div></div>
@@ -416,6 +425,17 @@
       </header>
       <div class="sheet">
       <dl class="metas"><div><dt>기간</dt><dd>2026.10<br>준비 1주 + 본 대회 5시간</dd></div><div><dt>인원</dt><dd>1인 참가</dd></div><div><dt>대회</dt><dd>카카오의 AI 경진대회<br>AI TOP 100</dd></div><div><dt>내 역할</dt><dd>기획부터 운영 서버<br>배포까지</dd></div></dl>
+      <div class="shots shots-chat">
+        <div class="shots-note"><h3>화면</h3><p>대회를 준비하며 연습용으로 만든 가상 매장에 같은 에이전트를 붙여, 카카오톡 채널에서 대화한 화면입니다. 대회 과제의 화면은 아닙니다.</p></div>
+        <figure class="shot">
+          <a class="frame frame-app zoom" href="assets/img/ai-top-100-01.webp"><img src="assets/img/ai-top-100-01.webp" width="780" height="866" loading="lazy" decoding="async" alt="카카오톡 채널 대화 화면. 상담 에이전트가 인사하고 '상품·가격 찾기', '주문하기', '가게 안내' 빠른 선택 버튼을 보여 줍니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>인사와 빠른 선택</figcaption>
+        </figure>
+        <figure class="shot">
+          <a class="frame frame-app zoom" href="assets/img/ai-top-100-02.webp"><img src="assets/img/ai-top-100-02.webp" width="780" height="774" loading="lazy" decoding="async" alt="카카오톡 채널 대화 화면. '고추에 쓸 비료 보여줘'라는 말에 에이전트가 상품 이름, 가격, 재고를 목록으로 답합니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>상품 조회 답변</figcaption>
+        </figure>
+      </div>
       <div class="two">
         <div><div class="blk"><h3>과제</h3><p>과제 속 조합은 지식이 문서와 관계자 경험에 흩어져 있어 상담 에이전트를 만들지 못하고 있었습니다. 관계자 역할 챗봇과 대화해 자료를 모으고, 검증하고 정제해서, 카카오톡 상담 에이전트를 만드는 과제였습니다.</p></div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>1인으로 참가해 기획부터 운영 서버 배포까지 개발했습니다.</li><li>관계자 역할 챗봇 10명 중 9명을 찾아 107개 질문으로 자료를 모으고, 출처가 달린 지식 파일 42개(190,804자)로 정리했습니다.</li><li>금액은 계산 도구가 내고, 모르면 조회로 확인하고, 고객이 고르기 전에는 접수하지 않고, 사람이 판단할 일은 넘기게 했습니다.</li><li>가짜 고객(LLM), 봇, 기계 검사, LLM 채점으로 이어지는 평가 하네스를 만들었습니다.</li></ul></div></div>
         <div><div class="blk"><h3>결과</h3><p>공개 사례 15건 중 14건을 통과한 상태로 제출했고, 심사 상담 30건을 처리했습니다.</p><dl class="nums"><div><dt>응답 평균</dt><dd>6.4초</dd></div><div><dt>응답 p95</dt><dd>14.4초</dd></div><div><dt>콜백</dt><dd>105 / 105</dd></div><div><dt>업무 API 오류</dt><dd>121회 중 1회</dd></div><div><dt>동시 15명 부하 시험</dt><dd>15 / 15</dd></div></dl></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">Claude</span><span class="tag">PostgreSQL</span><span class="tag">pgvector + BM25</span><span class="tag">오라클 클라우드 VM</span><span class="tag">Caddy</span><span class="tag">Cloudflare</span><span class="tag">카카오톡 채널 스킬·콜백</span></dd></div></dl></div></div>
@@ -480,84 +500,6 @@
     </div>
   </section>
 
-  <section class="proj-sec has-deco" id="reday" aria-labelledby="reday-h">
-    <span class="deco deco-ring" aria-hidden="true"></span><span class="deco deco-disc" aria-hidden="true"></span><span class="deco deco-dot" aria-hidden="true"></span>
-    <div class="proj glass g1 shine">
-      <header class="proj-top">
-        <div class="proj-title">
-          <h2 id="reday-h">ReDay<small>수면·활동 리듬 데이터 파이프라인</small></h2>
-          <span class="pill pill-state">진행 중</span>
-        </div>
-        <p class="proj-one">걸음·수면 기록(NHANES 공개 데이터)을 15분 단위 하루 리듬으로 바꾸는 데이터 파이프라인과 웰니스 서비스입니다.</p>
-      </header>
-      <div class="sheet">
-      <dl class="metas"><div><dt>기간</dt><dd>2026.11 ~ 12<br>12.24 발표 예정</dd></div><div><dt>인원</dt><dd>2인 팀</dd></div><div><dt>과정</dt><dd>SSAFY 데이터 트랙<br>최종 프로젝트</dd></div><div><dt>내 역할</dt><dd>실시간 스트림 단계</dd></div></dl>
-      <div class="two">
-        <div><div class="blk"><h3>과제</h3><p>하루 리듬을 바탕으로 리듬 지도, 내일 수면 예보, 비슷한 집단 비교, 루틴 제안을 제공하는 서비스를 2인 팀으로 만들고 있습니다.</p></div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>재생 시뮬레이터와 Kafka 토픽을 만들었습니다.</li><li>PyFlink 잡을 구현했습니다. 계약 검증, 하루 리듬 계산, PostgreSQL 저장, 설문, Elasticsearch 색인, 이탈 감지를 합니다.</li><li>처리량을 조정하고 지연(p95)을 측정했습니다.</li><li>PostgreSQL과 Elasticsearch를 매일 대조하게 했습니다.</li></ul><p class="aside">저장소 골격, ERD, 원천 수집, 레이크, HDFS 이전, 배치 대조, 업로드 경로는 팀원이 맡았습니다. Airflow DAG와 Kibana는 함께 만들었습니다.</p></div></div>
-        <div><div class="blk"><h3>결과</h3><p>진행 중이며 2026.12.24에 발표할 예정입니다. 아래는 끝난 실시간 스트림 단계의 측정값입니다.</p><dl class="nums"><div><dt>처리량</dt><dd>초당 1,577건 → 6,098건</dd></div><div><dt>ES 색인 p95, 초당 1,000건</dt><dd>16.6초 → 5.0초</dd></div><div><dt>ES 색인 p95, 초당 5,000건</dt><dd>5.3초 (목표 10초)</dd></div><div><dt>259,200건 재생 시 실패</dt><dd>0</dd></div><div><dt>같은 입력 재투입 시 중복 발행</dt><dd>0</dd></div></dl></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>내 담당</dt><dd><span class="tag">Kafka</span><span class="tag">PyFlink</span><span class="tag">PostgreSQL</span><span class="tag">Elasticsearch</span><span class="tag">py-spy</span><span class="tag">pytest</span><span class="tag">Docker Compose</span></dd></div><div><dt>공동</dt><dd><span class="tag">Airflow</span><span class="tag">Kibana</span></dd></div></dl></div></div>
-      </div>
-      <fieldset class="flow">
-        <legend class="sr-only">실시간 스트림 파이프라인 구조도에서 강조할 것 고르기</legend>
-        <input class="sr-only fv-0" type="radio" name="fv-reday" id="fv-reday-0" checked>
-        <input class="sr-only fv-1" type="radio" name="fv-reday" id="fv-reday-1">
-        <input class="sr-only fv-2" type="radio" name="fv-reday" id="fv-reday-2">
-        <div class="flow-head">
-          <div>
-            <h3>실시간 스트림 파이프라인</h3>
-            <p>내 담당과 팀원·공동 작업을 나누어 볼 수 있습니다.</p>
-          </div>
-          <div class="seg">
-            <label for="fv-reday-0">전체</label>
-            <label for="fv-reday-1">내 담당</label>
-            <label for="fv-reday-2">팀원·공동</label>
-          </div>
-        </div>
-        <div class="flow-body">
-          <svg class="flow-svg" viewBox="0 0 1040 364" aria-hidden="true" focusable="false"><g data-g="a" transform="translate(10,28)"><rect class="nd nd-a" width="180" height="120" rx="18"/><circle class="nd-num-bg" cx="24" cy="26" r="11"/><text class="nd-num" x="24" y="30.5">1</text><text class="nd-title" x="42" y="31.5">재생 시뮬레이터</text><text class="nd-desc" x="14" y="62">걸음·수면 기록을</text><text class="nd-desc" x="14" y="81">다시 흘려보냄</text><rect class="nd-tag-bg nd-tag-bg-a" x="14" y="92" width="59" height="20" rx="10"/><text class="nd-tag nd-tag-a" x="43.5" y="106.3">내 담당</text></g><polyline class="ar" points="202,82 208,88 202,94"/><g data-g="a" transform="translate(220,28)"><rect class="nd nd-a" width="180" height="120" rx="18"/><circle class="nd-num-bg" cx="24" cy="26" r="11"/><text class="nd-num" x="24" y="30.5">2</text><text class="nd-title" x="42" y="31.5">Kafka 토픽</text><text class="nd-desc" x="14" y="62">기록을 받아</text><text class="nd-desc" x="14" y="81">잡으로 전달</text><rect class="nd-tag-bg nd-tag-bg-a" x="14" y="92" width="59" height="20" rx="10"/><text class="nd-tag nd-tag-a" x="43.5" y="106.3">내 담당</text></g><polyline class="ar" points="412,82 418,88 412,94"/><g data-g="a" transform="translate(430,28)"><rect class="nd nd-a" width="180" height="120" rx="18"/><circle class="nd-num-bg" cx="24" cy="26" r="11"/><text class="nd-num" x="24" y="30.5">3</text><text class="nd-title" x="42" y="31.5">PyFlink 잡</text><text class="nd-desc" x="14" y="62">계약 검증, 하루 리듬,</text><text class="nd-desc" x="14" y="81">설문, 이탈 감지</text><rect class="nd-tag-bg nd-tag-bg-a" x="14" y="92" width="59" height="20" rx="10"/><text class="nd-tag nd-tag-a" x="43.5" y="106.3">내 담당</text></g><polyline class="ar" points="622,82 628,88 622,94"/><g data-g="a" transform="translate(640,28)"><rect class="nd nd-a" width="180" height="120" rx="18"/><circle class="nd-num-bg" cx="24" cy="26" r="11"/><text class="nd-num" x="24" y="30.5">4</text><text class="nd-title" x="42" y="31.5">PostgreSQL</text><text class="nd-desc" x="14" y="62">하루 리듬 저장,</text><text class="nd-desc" x="14" y="81">저장된 행만 내보냄</text><rect class="nd-tag-bg nd-tag-bg-a" x="14" y="92" width="59" height="20" rx="10"/><text class="nd-tag nd-tag-a" x="43.5" y="106.3">내 담당</text></g><polyline class="ar" points="832,82 838,88 832,94"/><g data-g="a" transform="translate(850,28)"><rect class="nd nd-a" width="180" height="120" rx="18"/><circle class="nd-num-bg" cx="24" cy="26" r="11"/><text class="nd-num" x="24" y="30.5">5</text><text class="nd-title" x="42" y="31.5">Elasticsearch</text><text class="nd-desc" x="14" y="62">색인 p95 5.3초</text><text class="nd-desc" x="14" y="81">(초당 5,000건일 때)</text><rect class="nd-tag-bg nd-tag-bg-a" x="14" y="92" width="59" height="20" rx="10"/><text class="nd-tag nd-tag-a" x="43.5" y="106.3">내 담당</text></g><path class="ar ar-loop" d="M790 228 V156"/><polyline class="ar ar-loop" points="784,161 790,154 796,161"/><path class="ar ar-loop" d="M880 228 V156"/><polyline class="ar ar-loop" points="874,161 880,154 886,161"/><g data-g="a" transform="translate(745,232)"><rect class="nd nd-a" width="180" height="120" rx="18"/><text class="nd-title" x="14" y="31.5">매일 대조</text><text class="nd-desc" x="14" y="62">두 저장소를 비교,</text><text class="nd-desc" x="14" y="81">고장 낸 뒤에도 차이 0</text><rect class="nd-tag-bg nd-tag-bg-a" x="14" y="92" width="59" height="20" rx="10"/><text class="nd-tag nd-tag-a" x="43.5" y="106.3">내 담당</text></g><g data-g="a"><path class="note-lead" d="M520 150 L540 232"/><rect class="note-box" x="430" y="232" width="290" height="120" rx="18"/><text class="note-t" x="446" y="258">처리량 조정</text><text class="note-p" x="446" y="282">초당 1,577건 → 6,098건</text><text class="note-p" x="446" y="301">병렬도, 파티션, 슬롯을 조정하고</text><text class="note-p" x="446" y="320">py-spy로 병목을 찾았습니다</text></g><g data-g="b" transform="translate(10,232)"><rect class="nd" width="180" height="120" rx="18"/><text class="nd-title" x="14" y="31.5">레이크·배치</text><text class="nd-desc" x="14" y="62">원천 수집, 레이크,</text><text class="nd-desc" x="14" y="81">HDFS 이전, 배치 대조</text><rect class="nd-tag-bg" x="14" y="92" width="44" height="20" rx="10"/><text class="nd-tag" x="36.0" y="106.3">팀원</text></g><g data-g="b" transform="translate(220,232)"><rect class="nd" width="180" height="120" rx="18"/><text class="nd-title" x="14" y="31.5">Airflow·Kibana</text><text class="nd-desc" x="14" y="62">Airflow DAG와</text><text class="nd-desc" x="14" y="81">Kibana를 함께 만듦</text><rect class="nd-tag-bg" x="14" y="92" width="44" height="20" rx="10"/><text class="nd-tag" x="36.0" y="106.3">공동</text></g></svg>
-          <ol class="flow-list">
-            <li data-g="a"><span class="n">1</span><div><b>재생 시뮬레이터</b><p>걸음·수면 기록을 다시 흘려보냅니다.</p><span class="tag tag-a">내 담당</span></div></li>
-            <li data-g="a"><span class="n">2</span><div><b>Kafka 토픽</b><p>기록을 받아 잡으로 전달합니다.</p><span class="tag tag-a">내 담당</span></div></li>
-            <li data-g="a"><span class="n">3</span><div><b>PyFlink 잡</b><p>계약 검증, 하루 리듬 계산, 설문, 이탈 감지를 합니다.</p><span class="tag tag-a">내 담당</span></div></li>
-            <li data-g="a"><span class="n">4</span><div><b>PostgreSQL</b><p>하루 리듬을 저장하고, 실제로 저장된 행만 내보냅니다.</p><span class="tag tag-a">내 담당</span></div></li>
-            <li data-g="a"><span class="n">5</span><div><b>Elasticsearch</b><p>색인합니다. 초당 5,000건일 때 p95 5.3초입니다.</p><span class="tag tag-a">내 담당</span></div></li>
-            <li class="back" data-g="a"><span class="n none" aria-hidden="true"></span><div><b>매일 대조</b><p>PostgreSQL과 Elasticsearch를 매일 비교합니다. 일부러 고장을 낸 뒤에도 차이 0을 확인했습니다.</p><span class="tag tag-a">내 담당</span></div></li>
-            <li data-g="b"><span class="n none" aria-hidden="true"></span><div><b>레이크·배치</b><p>원천 수집, 레이크, HDFS 이전, 배치 대조는 팀원이 맡았습니다.</p><span class="tag">팀원</span></div></li>
-            <li data-g="b"><span class="n none" aria-hidden="true"></span><div><b>Airflow·Kibana</b><p>Airflow DAG와 Kibana는 함께 만들었습니다.</p><span class="tag">공동</span></div></li>
-          </ol>
-        </div>
-        <p class="flow-legend"><span class="la"><i></i>내 담당 (실시간 스트림 단계)</span><span class="lb"><i></i>팀원 담당과 공동 작업</span></p>
-        <p class="flow-cap">실제로 저장된 행만 Elasticsearch로 내보내고, 두 저장소를 매일 대조합니다.</p>
-      </fieldset>
-      <div class="cases"><h3>설계와 문제 해결</h3>
-        <article class="case">
-          <h4>처리량을 높였습니다</h4>
-          <dl class="steps">
-            <div><dt>문제</dt><dd>처리량이 초당 1,577건이었습니다.</dd></div>
-            <div><dt>판단</dt><dd>병렬도, 파티션, 슬롯을 조정하고, py-spy로 병목을 찾아 상태 캐시를 설정했습니다.</dd></div>
-            <div><dt>결과</dt><dd>초당 6,098건이 되었습니다. 초당 1,000건에서 ES 색인 p95가 16.6초에서 5.0초로 줄었고, 초당 5,000건에서도 5.3초로 목표 10초 안에 들었습니다.</dd></div>
-          </dl>
-        </article>
-        <article class="case">
-          <h4>새 잡이 멈추던 문제를 풀었습니다</h4>
-          <dl class="steps">
-            <div><dt>문제</dt><dd>슬롯이 4개라 새 잡이 대기 상태에서 멈췄습니다.</dd></div>
-            <div><dt>판단</dt><dd>병렬도를 맞추었습니다.</dd></div>
-            <div><dt>결과</dt><dd>잡 3개가 슬롯을 나눠 쓰게 되었습니다.</dd></div>
-          </dl>
-        </article>
-        <article class="case">
-          <h4>두 저장소가 어긋나지 않게 했습니다</h4>
-          <dl class="steps">
-            <div><dt>문제</dt><dd>PostgreSQL과 Elasticsearch의 내용이 어긋날 수 있습니다.</dd></div>
-            <div><dt>판단</dt><dd>실제로 저장된 행만 내보내고(RETURNING, update_count), 두 저장소를 매일 대조했습니다.</dd></div>
-            <div><dt>결과</dt><dd>일부러 고장을 낸 뒤에도 차이 0을 확인했습니다. 259,200건을 재생했을 때 실패 0, 같은 입력을 다시 넣어도 중복 발행 0이었습니다.</dd></div>
-          </dl>
-        </article>
-      </div>
-      </div>
-    </div>
-  </section>
-
   <section class="proj-sec has-deco" id="vqa" aria-labelledby="vqa-h">
     <span class="deco deco-ring" aria-hidden="true"></span><span class="deco deco-disc" aria-hidden="true"></span><span class="deco deco-dot" aria-hidden="true"></span>
     <div class="proj glass g1 shine">
@@ -570,6 +512,13 @@
       </header>
       <div class="sheet">
       <dl class="metas"><div><dt>기간</dt><dd>2026.09</dd></div><div><dt>인원</dt><dd>4인 팀</dd></div><div><dt>대회</dt><dd>SSAFY 16기 2회차<br>AI 챌린지 (Kaggle)</dd></div><div><dt>내 역할</dt><dd>평가 기준 설계부터<br>최종 제출까지</dd></div></dl>
+      <div class="shots shots-one">
+        <div class="shots-note"><h3>화면</h3><p>발표 자료에 쓴 그림에서 세부 숫자를 뺀 것입니다. 같은 이미지에서 나온 문항이 학습과 검증으로 갈라지지 않게 묶고, 각 문항은 자신을 학습하지 않은 모델로 평가(OOF)했습니다. 대회 데이터의 이미지는 싣지 않았습니다.</p></div>
+        <figure class="shot shot-main">
+          <a class="frame frame-fig zoom" href="assets/img/vqa-01.webp"><img src="assets/img/vqa-01.webp" width="1600" height="910" loading="lazy" decoding="async" alt="5-Fold 분할 그림. 데이터를 다섯 묶음으로 나누고, Fold마다 한 묶음은 검증에, 나머지 네 묶음은 학습에 씁니다. 같은 이미지 그룹은 같은 묶음에 둡니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>세 모델을 같은 분할로 비교한 5-Fold 기준</figcaption>
+        </figure>
+      </div>
       <div class="two">
         <div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>5-Fold 학습 기준을 설계했습니다.</li><li>OOF 평가를 했습니다.</li><li>Selective TTA를 적용했습니다.</li><li>최종 제출을 맡았습니다.</li></ul><p class="aside">모델 학습과 앙상블 구성은 팀이 함께 했습니다.</p></div></div>
         <div><div class="blk"><h3>결과</h3><p>Public Leaderboard 217팀 중 5위를 기록했습니다. 최고 점수는 0.97855이고, 기준 코드는 0.32~0.48이었습니다.</p></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">VLM 파인튜닝(Gemma, Qwen-VL)</span><span class="tag">StratifiedGroupKFold</span><span class="tag">SHA-256 중복 이미지 묶기</span><span class="tag">확률 앙상블</span><span class="tag">Selective TTA</span><span class="tag">McNemar 검정</span><span class="tag">Colab GPU</span></dd></div></dl></div></div>
@@ -646,6 +595,17 @@
       </header>
       <div class="sheet">
       <dl class="metas"><div><dt>기간</dt><dd>2025.10 ~ 12</dd></div><div><dt>인원</dt><dd>4인 팀</dd></div><div><dt>과정</dt><dd>광주인공지능사관학교<br>파이널 프로젝트</dd></div><div><dt>내 역할</dt><dd>분석 엔진,<br>화면·서버 연결</dd></div></dl>
+      <div class="shots shots-duo">
+        <div class="shots-note"><h3>화면</h3><p>4인 팀 프로젝트의 화면입니다. 화면 속 글과 숫자는 시연용 예시 문서의 내용입니다. 최종 생성 그래프의 코드는 주로 팀원이 짰고, 저는 분석 엔진과 화면·서버 연결을 맡았습니다.</p></div>
+        <figure class="shot shot-main">
+          <a class="frame frame-web zoom" href="assets/img/paladoc-01.webp"><img src="assets/img/paladoc-01.webp" width="1241" height="703" loading="lazy" decoding="async" alt="PALADOC 작성 화면. 왼쪽에 제안서 목차, 가운데에 그래프가 들어간 초안 문서, 오른쪽에 추가 정보를 묻고 답하는 대화 창이 있습니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>항목별 작성 화면. 목차, 초안, 대화가 한 화면에 있습니다.</figcaption>
+        </figure>
+        <figure class="shot shot-sub">
+          <a class="frame frame-web zoom" href="assets/img/paladoc-02.webp"><img src="assets/img/paladoc-02.webp" width="1240" height="703" loading="lazy" decoding="async" alt="PALADOC 프로젝트 분석 준비 화면. 공고문 문서와 첨부파일 모음을 올리는 칸 두 개와 '분석 시작' 버튼이 있습니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>공고문을 올리는 분석 준비 화면</figcaption>
+        </figure>
+      </div>
       <div class="two">
         <div><div class="blk"><h3>과제</h3><p>정부 R&amp;D 공고문(PDF)과 기업 정보를 넣으면 요건과 평가기준을 뽑고, 사용자와 대화하며 정보를 받아 사업계획서 항목을 작성해 주는 에이전트를 만들었습니다.</p></div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>기획 문서를 썼습니다.</li><li>FastAPI 분석 엔진에서 GPT-4o Vision 기반 목차 추출, 유사도 검색 결과 정리, 전략 노드 추가, 분석 대시보드, docx 저장, 파일 업로드 문제 해결을 맡았습니다.</li><li>프런트엔드와 백엔드를 연결했습니다.</li></ul><p class="aside">최종 생성 그래프의 코드는 주로 팀원이 짰습니다. 항목별로 쓰자는 제 의견이 설계에 반영되었습니다.</p></div></div>
         <div><div class="blk"><h3>결과</h3><p>프로젝트를 완성해 발표했습니다. 최종 생성 그래프는 항목별 정보 충분성(80점 기준)을 평가해, 부족하면 사용자에게 묻고 충분하면 그 항목의 초안을 쓰는 구조가 되었습니다.</p></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">RAG(ChromaDB)</span><span class="tag">GPT-4o Vision</span><span class="tag">Claude</span><span class="tag">React</span><span class="tag">Zustand</span><span class="tag">Spring Boot</span><span class="tag">MyBatis</span><span class="tag">Oracle</span></dd></div></dl></div></div>
@@ -712,6 +672,17 @@
       </header>
       <div class="sheet">
       <dl class="metas"><div><dt>기간</dt><dd>2025.09</dd></div><div><dt>인원</dt><dd>6인 팀</dd></div><div><dt>대회</dt><dd>인공지능사관학교 6기<br>온라인 해커톤</dd></div><div><dt>내 역할</dt><dd>화면과 API<br>(팀원 1명과 함께)</dd></div></dl>
+      <div class="shots shots-duo">
+        <div class="shots-note"><h3>화면</h3><p>6인 팀 프로젝트의 화면입니다. 화면과 API는 팀원 1명과 함께 구현했습니다.</p></div>
+        <figure class="shot shot-main">
+          <a class="frame frame-web zoom" href="assets/img/festival-01.webp"><img src="assets/img/festival-01.webp" width="1600" height="807" loading="lazy" decoding="async" alt="전라남도 축제 데이터 분석 화면. 왼쪽에 지역과 축제 필터, 가운데에 축제 위치 지도, 오른쪽에 연도별 방문객 수 차트가 있습니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>지도와 방문객 차트</figcaption>
+        </figure>
+        <figure class="shot shot-sub">
+          <a class="frame frame-web zoom" href="assets/img/festival-02.webp"><img src="assets/img/festival-02.webp" width="1600" height="807" loading="lazy" decoding="async" alt="차트만 보는 화면. 총 매출, 홍보량, 예산, 일 평균 방문객을 축제별 선 그래프로 비교합니다."><span class="sr-only"> 크게 보기</span></a>
+          <figcaption>지표별 비교 차트</figcaption>
+        </figure>
+      </div>
       <div class="two">
         <div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>팀원 1명과 짝을 이뤄 React와 Chart.js 화면을 구현했습니다.</li><li>같은 팀원과 함께 Spring Boot와 MySQL로 API를 구현했습니다.</li></ul><p class="aside">예산, 홍보 강도, 프로그램 수를 바꾸면 예상 방문객과 매출을 계산하고, PDF 보고서로 내려받을 수 있는 서비스입니다.</p></div></div>
         <div><div class="blk"><h3>결과</h3><p>인공지능사관학교 6기 온라인 해커톤에서 우수상을 받았습니다.</p></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">React</span><span class="tag">Chart.js</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">FastAPI 예측 서버</span><span class="tag">iText(PDF)</span></dd></div></dl></div></div>
@@ -768,9 +739,9 @@
           <table class="lv">
             <thead><tr><th scope="col">기술</th><th scope="col">수준</th><th scope="col">쓴 프로젝트</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Python</th><td class="l">중</td><td class="w">Amore-Fit, 우리동네 리포트, AI TOP 100 예선, ReDay, SSAFY AI 챌린지, PALADOC</td></tr>
+              <tr><th scope="row">Python</th><td class="l">중</td><td class="w">Amore-Fit, 우리동네 리포트, AI TOP 100 예선, SSAFY AI 챌린지, PALADOC</td></tr>
               <tr><th scope="row">LangChain</th><td class="l">중</td><td class="w">Amore-Fit, 우리동네 리포트, AI TOP 100 예선</td></tr>
-              <tr><th scope="row">PostgreSQL</th><td class="l">중</td><td class="w">Amore-Fit, AI TOP 100 예선, ReDay</td></tr>
+              <tr><th scope="row">PostgreSQL</th><td class="l">중</td><td class="w">Amore-Fit, AI TOP 100 예선</td></tr>
               <tr><th scope="row">Java</th><td class="l">중</td><td class="w">전남 축제 데이터 대시보드</td></tr>
               <tr><th scope="row">Spring Boot</th><td class="l">중</td><td class="w">전남 축제 데이터 대시보드</td></tr>
               <tr><th scope="row">MySQL</th><td class="l">중</td><td class="w">전남 축제 데이터 대시보드</td></tr>
@@ -787,7 +758,6 @@
             <div><dt>RAG와 검색</dt><dd><span class="tag">ChromaDB</span><span class="tag">pgvector</span><span class="tag">BM25</span></dd></div>
             <div><dt>백엔드</dt><dd><span class="tag">FastAPI</span></dd></div>
             <div><dt>평가와 검증</dt><dd><span class="tag">평가 하네스</span><span class="tag">5-Fold OOF</span><span class="tag">McNemar 검정</span></dd></div>
-            <div><dt>데이터 엔지니어링</dt><dd><span class="tag">Kafka</span><span class="tag">PyFlink</span><span class="tag">Elasticsearch</span><span class="tag">Airflow (공동)</span><span class="tag">Kibana (공동)</span></dd></div>
             <div><dt>모델</dt><dd><span class="tag">Hugging Face</span><span class="tag">Selective TTA</span></dd></div>
             <div><dt>배포와 인프라</dt><dd><span class="tag">Docker</span><span class="tag">GCP Cloud Run</span><span class="tag">GitHub Actions</span><span class="tag">오라클 클라우드 VM</span><span class="tag">Caddy</span><span class="tag">Cloudflare</span></dd></div>
             <div><dt>외부 API</dt><dd><span class="tag">Apify</span><span class="tag">카카오 지도 API</span><span class="tag">카카오톡 채널 스킬·콜백</span><span class="tag">SMTP</span></dd></div>
@@ -801,7 +771,16 @@
 
 <footer class="foot wrap">
   <p>조수연, AI 서비스 개발자</p>
-  <p>업데이트 2026-12-06 <a href="https://github.com/suyeonJo" rel="noopener noreferrer">GitHub</a></p>
+  <p>업데이트 2026-12-07 <a href="https://github.com/suyeonJo" rel="noopener noreferrer">GitHub</a></p>
 </footer>
+
+<dialog class="lb" id="lb" aria-labelledby="lb-cap">
+  <div class="lb-bar">
+    <p id="lb-cap"></p>
+    <button type="button" class="lb-btn lb-z" id="lb-z" hidden>원래 크기</button>
+    <button type="button" class="lb-btn lb-x" id="lb-x">닫기</button>
+  </div>
+  <div class="lb-body" id="lb-body"></div>
+</dialog>
 </body>
 </html>
