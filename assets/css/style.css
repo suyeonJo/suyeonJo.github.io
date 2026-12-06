@@ -213,6 +213,27 @@ a{color:inherit}
 .facts dd{color:var(--ink-2)}
 .facts a{display:inline-block;padding-block:5px;color:var(--accent-ink);font-weight:600;text-underline-offset:3px}
 
+/* 사진이 있는 프로필 칸: 왼쪽 사진, 오른쪽 기본 정보 */
+.profile{display:grid;grid-template-columns:140px minmax(0,1fr);gap:var(--s-5);align-items:start;margin-top:var(--s-6);max-width:40em}
+.profile .facts{margin-top:0}
+.profile-photo{
+  display:block;width:100%;height:auto;aspect-ratio:413/531;object-fit:cover;
+  border-radius:18px;background:#fff;
+  box-shadow:0 0 0 1px var(--line), 0 14px 28px -18px var(--accent-glow), 0 4px 10px -6px rgba(18,24,26,.18);
+}
+
+/* 주요 성과 한 줄: 상은 금색 배지, 순위는 남색 테두리 배지 */
+.wins-sec{margin-top:var(--s-7)}
+.wins{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));border-radius:var(--r-card);overflow:hidden}
+.wins li + li{border-left:1px solid var(--line)}
+.wins a{display:flex;flex-direction:column;align-items:flex-start;gap:6px;height:100%;padding:var(--s-5);text-decoration:none;color:var(--ink);transition:background-color .2s}
+.wins a:hover{background:rgba(255,255,255,.55)}
+.wins b{font-size:17px;line-height:1.45;font-weight:700;letter-spacing:-.01em}
+.wins a > span:last-child{font-size:14px;line-height:1.5;color:var(--ink-2)}
+.wins .pill{padding:2px 13px;font-size:14px}
+.pill-rank{background:#fff;color:var(--accent-ink);box-shadow:inset 0 0 0 1.5px var(--accent-line)}
+.skill .proof .plain{display:inline-block;padding-block:5px;font-weight:600;color:var(--ink)}
+
 .hero-fig .deco-ring{width:74%;aspect-ratio:1;right:-30px;top:-34px}
 .hero-fig .deco-disc{width:40%;aspect-ratio:1;left:-24px;bottom:-26px}
 .hero-fig .deco-dot{width:54px;height:54px;right:20%;bottom:-18px}
@@ -247,7 +268,7 @@ a{color:inherit}
 .skills-wrap .deco-disc{width:260px;height:260px;left:-46px;bottom:-54px}
 .skills-wrap .deco-ring{width:300px;height:300px;right:-64px;top:-18px}
 .skills-wrap .deco-dot{width:64px;height:64px;left:44%;bottom:-22px}
-.skills{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));border-radius:var(--r-slab)}
+.skills{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));border-radius:var(--r-slab)}
 .skill{padding:var(--s-6)}
 .skill + .skill{border-left:1px solid var(--line)}
 .skill h3{font-size:21px;font-weight:700;letter-spacing:-.015em}
@@ -555,6 +576,9 @@ a{color:inherit}
   .pnav{top:70px;margin-top:var(--s-6)}
   .pnav a{min-height:40px}
   .hero-fig{max-width:36em}
+  .wins{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .wins li:nth-child(3){border-left:0}
+  .wins li:nth-child(n+3){border-top:1px solid var(--line)}
   .prow > *{grid-column:1}
   .prow .go{grid-column:2;grid-row:1}
   .prow .lbl{display:block}
@@ -572,6 +596,8 @@ a{color:inherit}
 }
 @media (max-width:520px){
   .wrap{width:min(100% - 24px, var(--page))}
+  .profile{grid-template-columns:minmax(0,1fr);gap:var(--s-4)}
+  .profile-photo{width:120px}
   .capsule{padding-left:16px;gap:var(--s-2)}
   .nav a{padding:0 11px;font-size:14px}
   /* 좁은 화면에서는 메뉴 다섯 개가 한 줄에 들어가게, GitHub 링크는 소개와 맨 아래에만 둡니다 */
@@ -657,7 +683,7 @@ a{color:inherit}
   .hero h1{font-size:22pt}
   .loop{padding:12px}
   .facts{margin-top:14px}
-  .skills{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .skills{grid-template-columns:repeat(3, minmax(0,1fr))}
   .duo{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
   .skill,.duo > div{padding:14px}
   .skill + .skill,.duo > div + div{border-top:0;border-left:1px solid #c5cccf}
@@ -685,7 +711,7 @@ a{color:inherit}
   .steps{grid-template-columns:repeat(3, minmax(0,1fr));gap:16px}
   .lv td.w,.lv thead th:last-child{display:table-cell}
   .foot{margin:24px 0 0}
-  .skills,.duo,.prow,.case,.flow-list li,.loop,.metas,.rec,.lv tr,.used > div,.shot,.shots-note{break-inside:avoid}
+  .skills,.duo,.wins,.profile,.prow,.case,.flow-list li,.loop,.metas,.rec,.lv tr,.used > div,.shot,.shots-note{break-inside:avoid}
   h2,h3,h4,.proj-top{break-after:avoid}
   /* 프로젝트는 새 쪽에서 시작하고, 구조도 제목만 쪽 끝에 남지 않게 합니다 */
   .proj-sec{break-before:page;margin-top:0}
