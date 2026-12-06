@@ -2,23 +2,23 @@
    조수연 포트폴리오
    1. 토큰
    포인트 색은 --accent 한 줄만 바꾸면 전체가 따라 바뀝니다.
-   금색(--gold)은 상 배지와 배경의 작은 장식에만 씁니다.
+   노란색(--gold 계열)은 남색 바탕 위 글자, 형광펜 밑줄, 배경의 작은 장식에만 씁니다.
    흰 바탕 위 글자로는 쓰지 않습니다(대비가 낮아 읽기 어려움).
    ========================================================= */
 :root{
-  --accent:#1F3A68;
-  --gold:#C9A227;
-  --gold-soft:#E2C66B;
-  --gold-deep:#14264A;
+  --accent:#30397D;
+  --gold:#F2C94C;
+  --gold-soft:#FFE38F;
+  --gold-hl:#F9EEC1;
 
   /* color-mix를 모르는 브라우저용 고정값 */
-  --accent-ink:#152A4D;
-  --accent-wash:#E9EDF4;
-  --accent-soft:#D0D9E8;
-  --accent-line:#9DAEC9;
-  --accent-mid:#6C82A8;
-  --accent-glow:rgba(31,58,104,.24);
-  --base:#EEF1F5;
+  --accent-ink:#252C61;
+  --accent-wash:#ECEDF5;
+  --accent-soft:#D7D9EA;
+  --accent-line:#B4B7D3;
+  --accent-mid:#989CBE;
+  --accent-glow:rgba(48,57,125,.24);
+  --base:#EFF0F5;
 
   --ink:#12181A;
   --ink-2:#3F4A4E;
@@ -48,6 +48,9 @@
     --base:color-mix(in oklch, var(--accent) 5%, #F4F6F7);
   }
 }
+
+/* 가운데 밝기는 참고 그림의 라벤더 회색으로 고정합니다 */
+:root{--accent-mid:#989CBE}
 
 /* =========================================================
    2. 바탕
@@ -159,7 +162,7 @@ a{color:inherit}
   font-weight:700;font-size:15px;line-height:1.6;white-space:nowrap;
 }
 .pill-award{
-  background:linear-gradient(180deg, var(--gold-soft), var(--gold));color:var(--gold-deep);
+  background:linear-gradient(180deg, #3B4589, var(--accent));color:var(--gold-soft);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.4), inset 0 -1px 0 rgba(0,0,0,.12), 0 8px 16px -8px var(--accent-glow);
 }
 .pill-state{
@@ -191,11 +194,26 @@ a{color:inherit}
 }
 .nav a:hover{color:var(--ink);background:rgba(255,255,255,.5)}
 .nav a[aria-current="true"],.pnav a[aria-current="true"]{
-  color:var(--ink);
-  background:linear-gradient(180deg, #fff, rgba(255,255,255,.82));
-  box-shadow:inset 0 1px 0 #fff, 0 1px 2px rgba(18,24,26,.12), 0 8px 16px -8px var(--accent-glow);
+  color:var(--gold-soft);
+  background:linear-gradient(180deg, #3B4589, var(--accent));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 8px 16px -8px var(--accent-glow);
 }
 .nav .ext{margin-left:6px;color:var(--accent-ink);box-shadow:inset 0 0 0 1px var(--accent-line)}
+
+/* 위쪽 메뉴 캡슐은 남색 바탕. 글자는 흰색, 지금 보고 있는 곳과 GitHub는 노란 글자 */
+.site-head .capsule{--g-bg:linear-gradient(180deg, rgba(59,69,137,.94), rgba(48,57,125,.92))}
+.site-head .capsule.shine::after{background:linear-gradient(158deg, rgba(255,255,255,.16), rgba(255,255,255,0) 40%)}
+.site-head .capsule::before{opacity:.35}
+.site-head .brand b{color:#fff}
+.site-head .brand span{color:#C9CBE3}
+.site-head .nav a{color:rgba(255,255,255,.82)}
+.site-head .nav a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.site-head .nav a[aria-current="true"]{color:var(--gold-soft);background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,227,143,.4)}
+.site-head .nav .ext{color:var(--gold-soft);box-shadow:inset 0 0 0 1px rgba(255,227,143,.55)}
+.site-head :focus-visible{outline-color:var(--gold-soft)}
+
+/* 형광펜: 한 문장에서 가장 중요한 말에만 */
+mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl) 56%, var(--gold-hl) 94%, transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .04em}
 
 /* =========================================================
    6. 소개
@@ -248,7 +266,7 @@ a{color:inherit}
 .lp-st-key{fill:var(--accent)}
 .lp-t{font-size:16px;font-weight:700;fill:var(--ink);text-anchor:middle}
 .lp-t-sm{font-size:15px}
-.lp-t-key{fill:#fff}
+.lp-t-key{fill:var(--gold-soft)}
 .lp-l{font-size:13.5px;font-weight:700;fill:var(--ink);text-anchor:middle}
 
 /* 페이지에서 하나뿐인 자동 움직임: 처음 열릴 때 고리가 한 번 그려집니다.
