@@ -741,3 +741,11 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
   .lp-arc,.lp-head,.lp-head-out,.lp-out{animation:none !important}
   .pill-award,.lp-st-key,.flow-list .n,.tag-a,.flow-list li[data-g="a"],.flow-legend i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+.proj-kicker{margin-bottom:6px;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--accent)}
+.also{margin-top:var(--s-6);padding:var(--s-4) var(--s-5);border-radius:var(--r-chip);background:color-mix(in oklch, var(--accent) 5%, white);box-shadow:inset 0 0 0 1px var(--line)}
+.also-kicker{margin-bottom:4px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--accent)}
+.also h3{font-size:18px;font-weight:700;letter-spacing:-.015em}
+.also h3 small{display:inline-block;margin-left:10px;font-size:14px;font-weight:600;color:var(--ink-3)}
+.also p{margin-top:6px;max-width:46em;font-size:15.5px;line-height:1.65;color:var(--ink-2)}
+@media (max-width:640px){.also{padding:var(--s-3) var(--s-4)}.also h3 small{display:block;margin:4px 0 0}}
