@@ -558,6 +558,10 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
 .used > div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:var(--s-4);padding:var(--s-3) 0;border-top:1px solid var(--line)}
 .used dt{font-size:14px;font-weight:700;color:var(--ink-2);padding-top:3px}
 .used dd{display:flex;flex-wrap:wrap;gap:6px}
+/* 기술 로고: 사이트 남색 한 가지로 */
+.ti{display:inline-block;width:17px;height:17px;margin-right:7px;vertical-align:-3px;fill:var(--accent);flex:none}
+.lv tbody th .ti{width:18px;height:18px;margin-right:9px}
+.ti-none{visibility:hidden}
 .stack .sheet + .sheet{margin-top:10px}
 
 .foot{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;margin:var(--s-8) auto var(--s-7);padding-top:var(--s-4);border-top:1px solid var(--line-strong);font-size:14px;color:var(--ink-2)}
