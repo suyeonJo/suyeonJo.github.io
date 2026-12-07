@@ -120,9 +120,9 @@
           </div>
         </article>
         <article class="skill">
-          <h3>정확성 검증</h3>
-          <p class="say">답을 내보내기 전에 검사하고, 떨어지면 이유를 붙여 다시 쓰게 합니다.</p>
-          <p class="tools">검증 후 재작성 루프, 평가 하네스(자동 채점 장치), OOF 평가(학습하지 않은 문항으로 평가)</p>
+          <h3>검증과 가드레일</h3>
+          <p class="say">답을 내보내기 전에 검사하고, AI가 해도 되는 일과 다룰 정보의 범위를 정해 둡니다.</p>
+          <p class="tools">검증 후 재작성 루프, 평가 하네스(자동 채점 장치), 행동 범위 제한(실행 전 사용자 확인), 개인정보 최소화(외부 AI 전송 전 얼굴 흐림)</p>
           <div class="proof">
             <b>근거 프로젝트</b>
             <ul>
@@ -130,6 +130,7 @@
               <li><a href="#ai-top-100">AI TOP 100 예선</a></li>
               <li><a href="#gagegrim">가게그림</a></li>
               <li><a href="#vqa">SSAFY AI 챌린지</a></li>
+              <li><a href="#finance">금융 기획</a></li>
             </ul>
           </div>
         </article>
@@ -316,7 +317,7 @@
         </figure>
       </div>
       <div class="two">
-        <div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>서비스를 기획하고 에이전트 흐름을 설계했습니다.</li><li>화면, 서버, API, DB, RAG를 통합하고 GCP Cloud Run과 GitHub Actions로 배포했습니다.</li><li>인플루언서와 판매 채널 소개글 임베딩을 pgvector에 저장하고 채널 적합도 점수를 계산했습니다.</li><li>신뢰도, 예상 참여율, 최종 점수를 DB에 저장해 필터, 차트, 제안서가 같은 점수를 쓰게 연결했습니다.</li></ul><p class="aside">ML 모델 3종(허수 계정 판별, 신뢰도, 성과 예측)은 팀원이 맡았습니다.</p></div></div>
+        <div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>서비스를 기획하고 에이전트 흐름을 설계했습니다.</li><li>화면, 서버, API, DB, RAG를 통합하고 GCP Cloud Run과 GitHub Actions로 배포했습니다.</li><li>인플루언서와 판매 채널 소개글 임베딩을 pgvector에 저장하고 채널 적합도 점수를 계산했습니다.</li><li>신뢰도, 예상 참여율, 최종 점수를 DB에 저장해 필터, 차트, 제안서가 같은 점수를 쓰게 연결했습니다.</li></ul></div></div>
         <div><div class="blk"><h3>결과</h3><p>아모레퍼시픽 AI Innovation Challenge 2026에서 우수상(전체 2위, AI 에이전트 제작 부문 1위)을 받았습니다.</p><p>오른쪽 칸에서는 최종 매칭 제안서, AI 시나리오 브리프, 예측 성과 시트, 리스크 가이드 4종을 만듭니다.</p></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">PostgreSQL(Supabase)</span><span class="tag">pgvector</span><span class="tag">ChromaDB</span><span class="tag">GCP Cloud Run</span><span class="tag">GitHub Actions</span><span class="tag">Apify</span><span class="tag">Vision API</span></dd></div></dl></div></div>
       </div>
       <fieldset class="flow">
@@ -406,7 +407,7 @@
         </figure>
       </div>
       <div class="two">
-        <div><div class="blk"><h3>과제</h3><p>대회 주제는 생성형 AI를 활용한 사회문제 해결이었습니다. 시민이 사진을 찍으면 위치, 문제 유형, 담당 부서, 신고문까지 처리하는 서비스를 만들었습니다.</p></div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>사진에서 메일 발송까지 이어지는 LangGraph 7개 노드 AI 흐름을 노트북(ipynb)에서 만들었습니다.</li><li>그 흐름 안에서 GPT-4o Vision으로 사진을 분석하고, 검사에서 떨어진 신고문을 실패 사유와 함께 다시 쓰게 했습니다.</li><li>팀장을 맡았고, 발표를 했습니다. 발표 자료는 팀원과 함께 만들었습니다.</li></ul><p class="aside">앱 화면과 서버는 팀원이 맡았습니다.</p></div></div>
+        <div><div class="blk"><h3>과제</h3><p>대회 주제는 생성형 AI를 활용한 사회문제 해결이었습니다. 시민이 사진을 찍으면 위치, 문제 유형, 담당 부서, 신고문까지 처리하는 서비스를 만들었습니다.</p></div><div class="blk"><h3>내가 한 일</h3><ul class="dots"><li>사진에서 메일 발송까지 이어지는 LangGraph 7개 노드 AI 흐름을 노트북(ipynb)에서 만들었습니다.</li><li>그 흐름 안에서 GPT-4o Vision으로 사진을 분석하고, 검사에서 떨어진 신고문을 실패 사유와 함께 다시 쓰게 했습니다.</li><li>팀장을 맡았고, 발표를 했습니다. 발표 자료는 팀원과 함께 만들었습니다.</li></ul></div></div>
         <div><div class="blk"><h3>결과</h3><p>AI 프론티어 해커톤에서 대상을 받았습니다. 시연에서는 담당 부서 대신 팀 메일함으로 신고 메일을 보내, 휴대폰으로 찍은 사진이 메일로 발송되는 데까지 확인했습니다.</p></div><div class="blk"><h3>기술</h3><dl class="techs"><div><dt>프로젝트 전체</dt><dd><span class="tag">LangGraph</span><span class="tag">GPT-4o Vision</span><span class="tag">카카오 지도 API</span><span class="tag">SMTP</span><span class="tag">FastAPI</span><span class="tag">React</span></dd></div></dl></div></div>
       </div>
       <fieldset class="flow">
