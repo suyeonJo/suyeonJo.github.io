@@ -11,7 +11,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous">
-<link rel="stylesheet" href="assets/css/style.css?v=2b5952df">
+<link rel="stylesheet" href="assets/css/style.css?v=393fa10f">
 <script src="assets/js/main.js?v=c6f9367f" defer></script>
 </head>
 <body>
@@ -37,7 +37,7 @@
   <section class="hero" id="intro" aria-labelledby="intro-h">
     <div>
       <p class="hero-who">조수연, AI 에이전트 개발자 · 데이터 엔지니어링</p>
-      <h1 id="intro-h">현업의 일을 AI 에이전트로 옮기고, <mark class="hl">답이 맞는지 확인하는 구조</mark>까지 만듭니다.</h1>
+      <h1 id="intro-h">업무를 이해하고, <mark class="hl">신뢰할&nbsp;수&nbsp;있는</mark> AI&nbsp;서비스를 만듭니다.</h1>
       <div class="profile">
       <img class="profile-photo" src="assets/img/profile.webp" width="413" height="531" alt="조수연 프로필 사진">
       <dl class="facts">
@@ -63,26 +63,28 @@
 
     <div class="hero-fig has-deco">
       <span class="deco deco-ring" aria-hidden="true"></span><span class="deco deco-disc" aria-hidden="true"></span><span class="deco deco-dot" aria-hidden="true"></span>
-      <figure class="loop glass g1 shine">
-        <svg viewBox="0 0 460 252" role="img" aria-labelledby="loop-t loop-d">
-          <title id="loop-t">쓰기와 검사가 이어진 고리</title>
-          <desc id="loop-d">쓴 것을 검사하고, 통과하면 내보내고, 떨어지면 이유를 붙여 다시 씁니다.</desc>
-          <path class="lp-arc" pathLength="1" d="M90 125 A85 85 0 0 1 260 125"/>
-          <path class="lp-arc second" pathLength="1" d="M260 125 A85 85 0 0 1 90 125"/>
-          <polygon class="lp-head" points="169,32 183,40 169,48"/>
-          <polygon class="lp-head" points="181,202 167,210 181,218"/>
-          <path class="lp-out" d="M300 125 H364"/>
-          <polygon class="lp-head-out" points="362,118 375,125 362,132"/>
-          <rect class="lp-st" x="52" y="103" width="76" height="44" rx="22"/>
-          <text class="lp-t" x="90" y="131">쓰기</text>
-          <rect class="lp-st-key" x="222" y="103" width="76" height="44" rx="22"/>
-          <text class="lp-t lp-t-key" x="260" y="131">검사</text>
-          <rect class="lp-st" x="378" y="103" width="78" height="44" rx="22"/>
-          <text class="lp-t lp-t-sm" x="417" y="131">내보내기</text>
-          <text class="lp-l" x="334" y="112">통과</text>
-          <text class="lp-l" x="175" y="242">떨어지면 이유를 붙여 다시</text>
+      <figure class="loop glass g1 shine" aria-labelledby="loop-h">
+        <p class="loop-title" id="loop-h">검증·재생성 루프</p>
+        <svg viewBox="0 0 360 126" role="img" aria-labelledby="loop-t loop-d">
+          <title id="loop-t">검증·재생성 루프</title>
+          <desc id="loop-d">AI가 생성한 결과를 코드로 검증합니다. 기준을 충족하면 결과를 전달하고, 충족하지 못하면 실패 사유를 반영해 다시 생성합니다.</desc>
+          <rect class="lp-st" x="2" y="14" width="80" height="46" rx="23"/>
+          <text class="lp-t" x="42" y="42.5">AI 생성</text>
+          <path class="lp-go" d="M86 37 H110"/>
+          <polygon class="lp-go-head" points="109,30 117,37 109,44"/>
+          <rect class="lp-st-key" x="120" y="14" width="80" height="46" rx="23"/>
+          <text class="lp-t lp-t-key" x="160" y="42.5">코드 검증</text>
+          <rect class="lp-pass-bg" x="206" y="4" width="66" height="21" rx="10.5"/>
+          <text class="lp-pass" x="239" y="19">기준 충족</text>
+          <path class="lp-go" d="M204 37 H268"/>
+          <polygon class="lp-go-head" points="267,30 275,37 267,44"/>
+          <rect class="lp-st" x="278" y="14" width="80" height="46" rx="23"/>
+          <text class="lp-t" x="318" y="42.5">결과 전달</text>
+          <path class="lp-back" d="M160 64 V96 H42 V74"/>
+          <polygon class="lp-back-head" points="35,75 42,65 49,75"/>
+          <text class="lp-back-l" x="101" y="118">실패 사유를 반영해 재생성</text>
         </svg>
-        <figcaption>에이전트를 만들 때 반복해서 쓰는 구조입니다. 쓰는 일과 통과시키는 일을 나누어 둡니다.</figcaption>
+        <figcaption>AI가 생성한 결과를 코드로 검증합니다. 기준을 충족하지 못하면 실패 사유를 반영해 다시 생성하도록 설계했습니다.</figcaption>
       </figure>
     </div>
   </section>
