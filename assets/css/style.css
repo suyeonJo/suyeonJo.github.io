@@ -298,7 +298,7 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
 .skill .proof a{display:inline-block;padding-block:5px;color:var(--accent-ink);font-weight:600;text-underline-offset:3px}
 
 /* =========================================================
-   8. 프로젝트 목록: 줄 카드 (프로젝트 / 내 몫 / 결과)
+   8. 프로젝트 목록: 줄 카드 (프로젝트 / 역할 / 결과)
    ========================================================= */
 .plist-wrap .deco-ring{width:420px;height:420px;right:-90px;top:120px}
 .plist-wrap .deco-disc{width:220px;height:220px;left:-52px;bottom:-48px}
@@ -640,7 +640,7 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
   .lv thead th:last-child{display:none}
 }
 
-/* 태블릿 너비: 목록의 '내 몫'과 '결과'를 나란히 두어 길이를 줄입니다 */
+/* 태블릿 너비: 목록의 '역할'과 '결과'를 나란히 두어 길이를 줄입니다 */
 @media screen and (min-width:521px) and (max-width:860px){
   .prow{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 20px;column-gap:var(--s-5)}
   .prow > .pmain{grid-column:1 / 3}
