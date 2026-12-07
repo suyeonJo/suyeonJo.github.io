@@ -2,7 +2,7 @@
    조수연 포트폴리오
    1. 토큰
    포인트 색은 --accent 한 줄만 바꾸면 전체가 따라 바뀝니다.
-   노란색(--gold 계열)은 남색 바탕 위 글자, 형광펜 밑줄, 배경의 작은 장식에만 씁니다.
+   노란색(--gold 계열)은 남색 바탕 위 글자, 형광펜 밑줄, 배경의 작은 장식, 구조도의 검사 통과 지점에만 씁니다.
    흰 바탕 위 글자로는 쓰지 않습니다(대비가 낮아 읽기 어려움).
    ========================================================= */
 :root{
@@ -247,6 +247,7 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
 .wins a{display:flex;flex-direction:column;align-items:flex-start;gap:6px;height:100%;padding:var(--s-5);text-decoration:none;color:var(--ink);transition:background-color .2s}
 .wins a:hover{background:rgba(255,255,255,.55)}
 .wins b{font-size:17px;line-height:1.45;font-weight:700;letter-spacing:-.01em}
+.wins .win-sub{margin-top:-4px;font-size:14.5px;line-height:1.45;font-weight:600;color:var(--accent-ink)}
 .wins a > span:last-child{font-size:14px;line-height:1.5;color:var(--ink-2)}
 .wins .pill{padding:2px 13px;font-size:14px}
 .pill-rank{background:#fff;color:var(--accent-ink);box-shadow:inset 0 0 0 1.5px var(--accent-line)}
@@ -490,6 +491,9 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
 .ar-loop{stroke:var(--accent);stroke-width:2.4}
 .ar-lbl{font-size:13px;font-weight:700;fill:var(--ink)}
 .ar-lbl-loop{fill:var(--accent-ink)}
+/* 구조도에서 검사를 통과하는 지점만 금색으로 표시합니다 */
+.nd-num-bg.gate,.pass-bg{fill:var(--gold)}
+.nd-num.gate,.ar-lbl.pass{fill:var(--accent-ink)}
 .note-box{fill:rgba(255,255,255,.6);stroke:var(--line-strong);stroke-width:1;stroke-dasharray:4 4}
 .note-lead{fill:none;stroke:var(--ink-3);stroke-width:1;stroke-dasharray:2 4}
 .note-t{font-size:13px;font-weight:700;fill:var(--ink)}
@@ -504,6 +508,7 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
 .flow-list li[data-g="a"]{background:var(--accent-wash);box-shadow:inset 0 0 0 1.5px var(--accent)}
 .flow-list li.back{margin-left:var(--s-5)}
 .flow-list .n{display:grid;place-items:center;width:26px;height:26px;margin-top:2px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:700}
+.flow-list .n.gate{background:var(--gold);color:var(--accent-ink)}
 .flow-list .n.none{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink-3)}
 .flow-list b{font-size:16px}
 .flow-list p{font-size:15px;line-height:1.6;color:var(--ink-2)}
@@ -512,6 +517,9 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
 .flow-legend span{display:inline-flex;align-items:center;gap:8px}
 .flow-legend i{width:16px;height:16px;border-radius:5px;background:#fff;box-shadow:inset 0 0 0 1.2px var(--line-strong)}
 .flow-legend .la i{background:var(--accent-wash);box-shadow:inset 0 0 0 1.6px var(--accent)}
+.flow-legend .lp i{border-radius:50%;background:var(--gold);box-shadow:none}
+.gate-nw{white-space:nowrap}
+.gate-dot{display:inline-block;width:10px;height:10px;margin:0 4px 2px 0;border-radius:50%;background:var(--gold);vertical-align:middle}
 .flow-cap{margin-top:var(--s-2);font-size:15px;color:var(--ink-2);max-width:46em}
 
 /* 설계와 문제 해결 */
@@ -739,7 +747,7 @@ mark.hl{color:inherit;background:linear-gradient(transparent 56%, var(--gold-hl)
   .flow-head{break-inside:avoid;padding-bottom:200px;margin-bottom:-190px}
   [data-g]{opacity:1 !important}
   .lp-arc,.lp-head,.lp-head-out,.lp-out{animation:none !important}
-  .pill-award,.lp-st-key,.flow-list .n,.tag-a,.flow-list li[data-g="a"],.flow-legend i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pill-award,.lp-st-key,.flow-list .n,.tag-a,.flow-list li[data-g="a"],.flow-legend i,.gate-dot{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 
 .proj-kicker{margin-bottom:6px;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--accent)}
